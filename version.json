@@ -1,8 +1,8 @@
 {
-  "versionCode": 98,
-  "versionName": "4.9.55",
-  "apkUrl": "https://github.com/NovaRex79/ShiftCalender-releases/releases/download/v4.9.55/ShiftCalendar-v4.9.55-OCR-release.apk",
+  "versionCode": 99,
+  "versionName": "4.9.56",
+  "apkUrl": "https://github.com/NovaRex79/ShiftCalender-releases/releases/download/v4.9.56/ShiftCalendar-v4.9.56-OCR-release.apk",
   "sizeBytes": 27766813,
-  "sha256": "3a8124627addfff05134d3765df100aa695744ec46fbc58a75c7dfb4d25e823e",
+  "sha256": "60f25aa05f061f45a11a331e7a1b804d04198bed2f554d7e56e007a9b8b114ce",
   "notes": "최신 안정 버전"
 }
